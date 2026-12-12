@@ -1,0 +1,17 @@
+# Secrets: NEVER commit these
+.env
+.env.local
+.env.production
+# Zusatz (mit Nik abgestimmt): alle .env-Varianten sperren, nur die Vorlage erlauben
+.env*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build output
+.next/
+dist/
+
+# OS junk
+.DS_Store

@@ -1,0 +1,21 @@
+# Mein Lerntagebuch
+
+Sieben Tage Entwicklertagebuch aus dem **Vibe Coding Bootcamp** (Aufgabe M2.3.1).
+
+Jeden Tag gibt es eine Datei – `tag1.md` bis `tag7.md` – mit drei Fragen:
+
+1. **Was habe ich gelernt?**
+2. **Welches Problem hatte ich?**
+3. **Wie habe ich es gelöst?**
+
+## Spielregeln
+
+- Ein Commit pro Tag, mit klarer Beschreibung (`docs: tag 1 …`).
+- Neue Tage entstehen auf einem eigenen Branch (`feature/tag-<n>`) und kommen per Pull Request nach `main`.
+- Keine Schlüssel, Passwörter oder Namen von Personen im Tagebuch.
+
+## Inhalt
+
+| Tag | Datum | Thema |
+|---|---|---|
+| [Tag 1](tag1.md) | 12.12.2026 | Nuance bekommt „Teile finden“ – und mein erster kompletter Git-Ablauf |
