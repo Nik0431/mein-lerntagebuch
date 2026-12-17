@@ -22,3 +22,4 @@ Jeden Tag gibt es eine Datei – `tag1.md` bis `tag7.md` – mit drei Fragen:
 | [Tag 2](tag2.md) | 13.12.2026 | Zwei KIs im Team, ein Recherche-Nachschlagewerk – und ein Drucker, der wieder druckt |
 | [Tag 3](tag3.md) | 15.12.2026 | Recherche mit System, Skills verstehen – und ein Blick auf meine Schlüssel |
 | [Tag 4](tag4.md) | 16.12.2026 | Vom Recherchieren zum Bauen – und ein Spickzettel fürs Terminal |
+| [Tag 5](tag5.md) | 17.12.2026 | Fünf Entscheidungen, ein Bautagebuch – und eine Regel gegen KI-Meinungen |
