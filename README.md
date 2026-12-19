@@ -24,3 +24,4 @@ Jeden Tag gibt es eine Datei – `tag1.md` bis `tag7.md` – mit drei Fragen:
 | [Tag 4](tag4.md) | 16.12.2026 | Vom Recherchieren zum Bauen – und ein Spickzettel fürs Terminal |
 | [Tag 5](tag5.md) | 17.12.2026 | Fünf Entscheidungen, ein Bautagebuch – und eine Regel gegen KI-Meinungen |
 | [Tag 6](tag6.md) | 18.12.2026 | Gute Chefs für Agenten, eine Sandbox – und eine Gegenprüfung vor dem ersten Code |
+| [Tag 7](tag7.md) | 19.12.2026 | Meine erste Live-App über Git – und der erste echte Code für meine Agenten |
